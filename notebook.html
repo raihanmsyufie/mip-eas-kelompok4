@@ -7852,6 +7852,176 @@ a.anchor-link {
 </div>
 </div>
 </div>
+</div><div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5b7e2c1a">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="Sumber-Data-dan-Tanggal-Unduh">Sumber Data dan Tanggal Unduh<a class="anchor-link" href="#Sumber-Data-dan-Tanggal-Unduh">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Sumber</th>
+<th>Kode</th>
+<th>Periode</th>
+<th>Tanggal unduh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Harga 6 saham</td>
+<td>Yahoo Finance, Adjusted Close</td>
+<td>BBRI.JK, BMRI.JK, BBNI.JK, ASII.JK, UNTR.JK, BRMS.JK</td>
+<td>Sep 2021 sampai Sep 2026, bulanan</td>
+<td>18 Oktober 2026</td>
+</tr>
+<tr>
+<td>IHSG (proxy pasar)</td>
+<td>Yahoo Finance</td>
+<td>^JKSE</td>
+<td>Sep 2021 sampai Sep 2026, bulanan</td>
+<td>18 Oktober 2026</td>
+</tr>
+<tr>
+<td>Kurs USD/IDR</td>
+<td>Yahoo Finance, penutupan hari terakhir tiap bulan</td>
+<td>IDR=X</td>
+<td>Sep 2021 sampai Sep 2026, bulanan</td>
+<td>6 November 2026</td>
+</tr>
+<tr>
+<td>Harga emas</td>
+<td>Yahoo Finance, penutupan hari terakhir tiap bulan</td>
+<td>GC=F</td>
+<td>Sep 2021 sampai Sep 2026, bulanan</td>
+<td>6 November 2026</td>
+</tr>
+<tr>
+<td>Inflasi m-to-m</td>
+<td>Badan Pusat Statistik, melalui Kontan Pusat Data</td>
+<td>-</td>
+<td>Sep 2021 sampai Sep 2026, bulanan</td>
+<td>6 November 2026</td>
+</tr>
+<tr>
+<td>BI-Rate (Rf)</td>
+<td>Bank Indonesia, melalui Kontan Pusat Data</td>
+<td>-</td>
+<td>Sep 2021 sampai Sep 2026, bulanan</td>
+<td>6 November 2026</td>
+</tr>
+<tr>
+<td>Data fundamental 9 saham</td>
+<td>Stockbit, halaman Keystats</td>
+<td>Kode saham masing-masing</td>
+<td>TTM kuartal II 2026, neraca 30 Juni 2026</td>
+<td>9 Oktober 2026</td>
+</tr>
+</tbody>
+</table>
+<p>Data fundamental berasal dari Project ETS dan dipakai untuk analisis klaster sebelum tahap CAPM. Angka mentah, rumus rasio, dan tangkapan layar tiap saham ada di folder <a href="https://github.com/raihanmsyufie/mip-eas-kelompok4/tree/main/data_fundamental">data_fundamental</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Saham</th>
+<th>Penyaringan ETS</th>
+<th>ROE</th>
+<th>NPM</th>
+<th>Kas/Liabilitas</th>
+<th>DER (x)</th>
+<th>PBV (x)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BBCA</td>
+<td>Gugur, E(R) &lt; Rf</td>
+<td>21,47%</td>
+<td>48,31%</td>
+<td>1,52%</td>
+<td>0,01</td>
+<td>2,76</td>
+</tr>
+<tr>
+<td>BBRI</td>
+<td>Lolos</td>
+<td>19,02%</td>
+<td>28,71%</td>
+<td>1,22%</td>
+<td>0,06</td>
+<td>1,46</td>
+</tr>
+<tr>
+<td>BMRI</td>
+<td>Lolos</td>
+<td>21,87%</td>
+<td>39,72%</td>
+<td>1,02%</td>
+<td>0,15</td>
+<td>1,32</td>
+</tr>
+<tr>
+<td>BBNI</td>
+<td>Lolos</td>
+<td>12,63%</td>
+<td>27,82%</td>
+<td>0,81%</td>
+<td>0,28</td>
+<td>0,78</td>
+</tr>
+<tr>
+<td>TLKM</td>
+<td>Gugur, E(R) &lt; Rf</td>
+<td>15,18%</td>
+<td>12,01%</td>
+<td>32,44%</td>
+<td>0,68</td>
+<td>1,94</td>
+</tr>
+<tr>
+<td>ASII</td>
+<td>Lolos</td>
+<td>12,95%</td>
+<td>9,35%</td>
+<td>20,54%</td>
+<td>0,52</td>
+<td>0,85</td>
+</tr>
+<tr>
+<td>BRPT</td>
+<td>Gugur, volatilitas &gt; P90</td>
+<td>5,43%</td>
+<td>1,39%</td>
+<td>25,54%</td>
+<td>3,39</td>
+<td>3,02</td>
+</tr>
+<tr>
+<td>UNTR</td>
+<td>Lolos</td>
+<td>7,91%</td>
+<td>6,31%</td>
+<td>24,13%</td>
+<td>0,32</td>
+<td>0,96</td>
+</tr>
+<tr>
+<td>BRMS</td>
+<td>Lolos</td>
+<td>2,99%</td>
+<td>17,82%</td>
+<td>8,82%</td>
+<td>0,22</td>
+<td>3,71</td>
+</tr>
+</tbody>
+</table>
+<p>Rasio BBCA, TLKM, dan BRPT tidak dipakai dalam analisis klaster karena ketiga saham gugur pada tahap penyaringan. Bagian ini ditambahkan pada 23 Desember 2026, sedangkan data dan hasil perhitungan tidak berubah.</p>
+</div>
+</div>
+</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=81758ee7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
